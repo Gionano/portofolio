@@ -119,7 +119,7 @@ export const projects: ProjectMetadata[] = [
       requests: "2 downloads",
       latency: "—",
     },
-    repoUrl: "https://github.com/developer/forge-cli",
+    repoUrl: "https://github.com/gionano/forge-cli",
     terminalLogs: [
       "$ forge --version",
       "forge-cli v2.4.1 (rust 1.75.0)",
