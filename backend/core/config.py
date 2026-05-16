@@ -31,18 +31,20 @@ class Settings(BaseSettings):
 
     # ── Ollama ─────────────────────────────────────────────────────
     OLLAMA_URL: str = "http://localhost:11434"
-    OLLAMA_MODEL: str = "qwen2.5"
+    OLLAMA_MODEL: str = "llama3.2:1b"
     OLLAMA_TIMEOUT: float = 120.0  # seconds – generous for first-token latency
 
     # ── CORS ───────────────────────────────────────────────────────
     CORS_ORIGINS: List[str] = [
+        "*",
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        "http://192.168.100.124:3000"
     ]
 
     # ── Server ─────────────────────────────────────────────────────
     HOST: str = "0.0.0.0"
-    PORT: int = 8000
+    PORT: int = 8001
 
     # ── System Prompt ──────────────────────────────────────────────
     SYSTEM_PROMPT: str = (
